@@ -3,6 +3,7 @@
 * Ø28-508b-2
 
 ### Tidspunkt
+* Monday 10-02-2020
 * 10:00 - 14:00
 
 ### Attendee
