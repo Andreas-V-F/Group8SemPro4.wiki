@@ -4,7 +4,7 @@
 
 ### Tidspunkt
 * Monday 10-02-2020
-* 10:00 - 14:00
+* 10:00 - 11:00
 
 ### Attendees
 * Andreas A
