@@ -7,12 +7,12 @@
 * 10:00 - 14:00
 
 ### Attendees
-* Mads
-* Andreas A.
+* Andreas A
 * Lukas
 * Steffen
-* Andreas F.
-* Mikkel
+* Andreas F
+* Mads H
+* Mikkel H
 
 ### Preparation
 * Nothing
