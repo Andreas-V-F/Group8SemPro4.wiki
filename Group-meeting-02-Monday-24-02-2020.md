@@ -4,7 +4,7 @@
 
 ### Time
 * Mandag 24-02-2020
-* 10:00 - 
+* 10:00 - 11:05
 
 ### Attendees
 * Andreas A
