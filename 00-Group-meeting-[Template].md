@@ -1,12 +1,12 @@
-!!!!----TEMPLATE----!!!!
+# !!!!----TEMPLATE----!!!!
 
-# Monday
+# [DAY]
 ### Lokation
-* Discord (Online meeting)
+* 
 
 ### Time
 * [DAY & DATE]
-* 10:00 - 11:05
+* [ACTUAL TIME]
 
 ### Attendees
 * Andreas A
