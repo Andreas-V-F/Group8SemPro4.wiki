@@ -1,7 +1,7 @@
 # !!!!----TEMPLATE----!!!!
 
 # [DAY]
-### Lokation
+### Location
 * 
 
 ### Time
@@ -22,6 +22,6 @@
 ### Agenda
 * 
 
-### Referat
+### Summary
 * 
 # !!!!----TEMPLATE----!!!!
