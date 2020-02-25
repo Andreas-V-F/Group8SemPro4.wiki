@@ -1,5 +1,5 @@
 # Tuesday
-### Lokation
+### Location
 * Discord (Online meeting)
 
 ### Time
@@ -20,5 +20,5 @@
 ### Agenda
 * Reworked our project description on the base of our supervisor's feedback and send it for approvel
 
-### Referat
+### Summary
 * We have reworked the project description and send it for approvel to our supervisor
