@@ -1,5 +1,5 @@
 # Monday
-### Lokation
+### Location
 * Discord (Online meeting)
 
 ### Time
@@ -20,5 +20,5 @@
 ### Agenda
 * Make the project description document
 
-### Referat
+### Summary
 * We have created a project description document and talked more about what the project is going to be and how are we going to make it.
