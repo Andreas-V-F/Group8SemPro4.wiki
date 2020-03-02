@@ -19,9 +19,9 @@
 
 ### Agenda
 1. Srcum
-Værdien i scrum master og product owner
+- Værdien i scrum master og product owner
 2. Projektet?
-Helt basis hvordan virker komponent, undervisningen har ikke været tilstrækkeligt indtil videre
+- Helt basis hvordan virker komponent, undervisningen har ikke været tilstrækkeligt indtil videre
 Vores projekt idé som en helhed
 Netbeans Modules eller OSGi, hvad er at foretrække? (fordele og ulemper)
 3. Præsentation af projektet
