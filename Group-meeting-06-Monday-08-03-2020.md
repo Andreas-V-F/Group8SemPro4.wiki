@@ -19,7 +19,10 @@
 
 ### Agenda
 * Talking about the project
-** 
+- Requriements
+- Use cases
+- Netbeans / OGSi
+- Maybe putting some code on github (upload a "base" for the project, depending what the group are deciding to go with)
 
 ### Summary
 * EDIT THIS WHEN MEETING IS DONE
