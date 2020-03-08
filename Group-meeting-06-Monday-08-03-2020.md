@@ -1,10 +1,10 @@
 # Monday
 ### Location
-* Not decided yet
+* Online (Discord)
 
 ### Time
 * Monday 08-03-2020
-* [ACTUAL TIME] Not set yet
+* 10:00 - No end time yet
 
 ### Attendees
 * Andreas A
@@ -19,6 +19,7 @@
 
 ### Agenda
 * Talking about the project
+ -
 
 ### Summary
 * EDIT THIS WHEN MEETING IS DONE
