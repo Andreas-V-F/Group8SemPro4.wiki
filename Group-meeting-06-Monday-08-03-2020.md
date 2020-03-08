@@ -19,7 +19,7 @@
 
 ### Agenda
 * Talking about the project
- -
+** 
 
 ### Summary
 * EDIT THIS WHEN MEETING IS DONE
