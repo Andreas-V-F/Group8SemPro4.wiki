@@ -4,7 +4,7 @@
 
 ### Time
 * Monday 08-03-2020
-* 10:00 - 
+* 10:00 - 12:02
 
 ### Attendees
 * Andreas A
