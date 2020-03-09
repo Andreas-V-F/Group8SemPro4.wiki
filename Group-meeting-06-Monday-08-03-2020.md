@@ -19,7 +19,7 @@
 
 ### Agenda
 * Talking about the project
-- Requirements
+- * * Requirements
 - Use cases
 - Netbeans / OGSi
 - Maybe putting some code on github (upload a "base" for the project, depending what the group are deciding to go with)
