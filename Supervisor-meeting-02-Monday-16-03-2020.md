@@ -33,6 +33,6 @@
 * AI is an actor (the enemy actor)
 * Stakeholder (the group, the lecturer, the supervisor, the players that gonna play the game)
 * Make an interface for general items
-* New name on "Stats" maybe "Attributes"
+* New name on "Stats" maybe "Attributes", maybe make it an interface
 * Make a word dictionary to explain special words and how it works in this project
 * Description of the different artifacts in the report, make a overview of the retport structure
