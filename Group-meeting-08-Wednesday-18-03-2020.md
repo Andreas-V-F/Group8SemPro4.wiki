@@ -15,7 +15,7 @@
 * Mikkel H
 
 ### Preparation
-* None
+* Think of a name to the project/game
 
 ### Agenda
 * Time estimate use cases
