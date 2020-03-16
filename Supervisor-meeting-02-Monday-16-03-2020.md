@@ -18,7 +18,14 @@
 * 
 
 ### Agenda
-* 
+* Is AI an actor?
+* We are unsure if there are any stakeholders in this project and if so which? 
+* Components inside larger components?
+* Can our "Stats" component be an interface?
+* We ain't sure about how to model a component diagram, we have tried to make one
+* We know that is not complete, but we are unsure if this is even the right way to model it
+* Good/bad of the work we have done so far
+* Next step in the process
 
 ### Summary
 * Change the "Player" name. Its easy to be confused with actual player behind the screen or the player/character in the game
