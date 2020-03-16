@@ -3,7 +3,7 @@
 * Online (Google Hangout)
 
 ### Time
-* Monday - 16-03-2020
+* Monday 16-03-2020
 * 9:15 - 9:40
 
 ### Attendees
