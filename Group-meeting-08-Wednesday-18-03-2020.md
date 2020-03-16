@@ -20,6 +20,7 @@
 ### Agenda
 * Time estimate use cases
 * Priority of use cases
+* Make some map requirements. Supervisor said "To move the player around the level" > you mean Map I think. Actually I don't recall seeing Map requirements? 
 
 ### Summary
 * 
