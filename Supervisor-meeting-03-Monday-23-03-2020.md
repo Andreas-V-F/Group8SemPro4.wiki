@@ -19,9 +19,9 @@
 
 ### Agenda
 * Talk about the sprint backlog
-    * as
-* Talk about the basic report structure, is there something that are missing
-
+    * Is the time estimate realistic?
+* Talk about the basic report structure
+    * Is there something that is missing?
 
 ### Summary
 * 
