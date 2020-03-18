@@ -19,7 +19,7 @@
 
 ### Agenda
 * Talk about the sprint backlog
- * as
+    * as
 * Talk about the basic report structure, is there something that are missing
 
 
