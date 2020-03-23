@@ -4,7 +4,7 @@
 
 ### Time
 * Monday 23-03-2020
-* 09:15 - 10:00
+* 09:15 - 09:30
 
 ### Attendees
 * Andreas A
