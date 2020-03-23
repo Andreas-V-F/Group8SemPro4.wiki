@@ -24,4 +24,6 @@
     * Is there something that is missing?
 
 ### Summary
-* 
+* Our time estimate is a little low
+* Supervisor says we should multiply the time estimates with 2
+* Make subtitles in the report
