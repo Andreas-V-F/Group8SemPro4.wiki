@@ -22,4 +22,9 @@
 * Code more of the project
 
 ### Summary
-* 
+* We go with OSGi in our project
+* Split up some codiing
+    * @mikk3l : sprites
+    * @BenderOfOnions : character movement
+    * @xmimmer og @Steffen : enemy
+    * @Timm og @Andreas : shoot
