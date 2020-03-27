@@ -23,7 +23,7 @@
 
 ### Summary
 * We go with OSGi in our project
-* Split up some codiing
+* Split up some coding
     * Mikkel : sprites
     * Lukas : character movement
     * Mads and Steffen : enemy
