@@ -4,7 +4,7 @@
 
 ### Time
 * Friday 26-03-2020
-* 10:00 - 13:00
+* 10:00 - 13:30
 
 ### Attendees
 * Andreas A
@@ -24,7 +24,7 @@
 ### Summary
 * We go with OSGi in our project
 * Split up some codiing
-    * @mikk3l : sprites
-    * @BenderOfOnions : character movement
-    * @xmimmer og @Steffen : enemy
-    * @Timm og @Andreas : shoot
+    * Mikkel : sprites
+    * Lukas : character movement
+    * Mads and Steffen : enemy
+    * Andreas F and Andreas A : shoot
