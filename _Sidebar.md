@@ -1,11 +1,4 @@
-<ul>
-  <li>Top level page
-    <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
-    </ul>
-  </li>
-</ul>
+
 
 <details>
 <summary>Group Meetings</summary>
@@ -35,7 +28,15 @@
 </details>
 
 <details>
-<summary>Heading</summary>
+<summary>Useful links</summary>
+
+
++ Google Drive:
+* https://drive.google.com/drive/folders/1C1FoKy1-9L8VEiggh16utWIXUsNs_-tm?usp=sharing
++ Contracts:
+* https://drive.google.com/drive/folders/17d1Cv-YtafYYQd-iXKRwpSWo7gD5oX57?usp=sharing
++ Diagrams and figures:
+* https://drive.google.com/drive/folders/1vshVan_DihnLuiVK0jK1kIgpOusPbfOM?usp=sharing
 
 + markdown list 1
     + nested list 1
