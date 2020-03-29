@@ -2,7 +2,7 @@ First Sidebar
 <details>
 <summary>Group Meetings</summary>
 
-+ Meeting 01
++ [Meeting 01](https://github.com/Andreas-V-F/Group8SemPro4.wiki.git)
 + Meeting 02
 + Meeting 03
 + Meeting 04
