@@ -1,6 +1,7 @@
 
 <details>
 <summary>Group Meetings</summary>
+<li>
 Group Meeting 01
 Group Meeting 02
 Group Meeting 03
@@ -8,6 +9,7 @@ Group Meeting 04
 Group Meeting 05
 Group Meeting 06
 Group Meeting 07
+</li>
 </details>
 
 <details>
