@@ -9,23 +9,28 @@
 
 <details>
 <summary>Group Meetings</summary>
-<li>Group Meeting 01</li>
-<li>Group Meeting 02</li>
-<li>Group Meeting 03</li>
-<li>Group Meeting 04</li>
-<li>Group Meeting 05</li>
-<li>Group Meeting 06</li>
-<li>Group Meeting 07</li>
+
++ Meeting 01
++ Meeting 02
++ Meeting 03
++ Meeting 04
++ Meeting 05
++ Meeting 06
++ Meeting 07
++ Meeting 08
++ Meeting 09
++ Meeting 10
+
 </details>
 
 <details>
 <summary>Supervisor Meetings</summary>
 
 + Supervisor Meeting 01
-    + Supervisor Meeting 02
-Supervisor Meeting 03
-Supervisor Meeting 04
-Supervisor Meeting 05
++ Supervisor Meeting 02
++ Supervisor Meeting 03
++ Supervisor Meeting 04
++ Supervisor Meeting 05
 
 </details>
 
