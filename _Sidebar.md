@@ -15,6 +15,5 @@ Hallo test sidebar
 
 <details>
 <summary>Group Meetings</summary>
-<br>
 This is how you dropdown.
 </details>
