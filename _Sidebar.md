@@ -9,15 +9,13 @@
 
 <details>
 <summary>Group Meetings</summary>
-<li>
-Group Meeting 01
-Group Meeting 02
-Group Meeting 03
-Group Meeting 04
-Group Meeting 05
-Group Meeting 06
-Group Meeting 07
-</li>
+<li>Group Meeting 01</li>
+<li>Group Meeting 02</li>
+<li>Group Meeting 03</li>
+<li>Group Meeting 04</li>
+<li>Group Meeting 05</li>
+<li>Group Meeting 06</li>
+<li>Group Meeting 07</li>
 </details>
 
 <details>
