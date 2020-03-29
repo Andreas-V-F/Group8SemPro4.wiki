@@ -14,7 +14,7 @@ Hallo test sidebar
 </ul>
 
 <details>
-<summary>How do I dropdown?</summary>
+<summary>Group Meetings</summary>
 <br>
 This is how you dropdown.
 </details>
