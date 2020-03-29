@@ -26,11 +26,11 @@
 <details>
 <summary>Supervisor Meetings</summary>
 
-+ Supervisor Meeting 01
-+ Supervisor Meeting 02
-+ Supervisor Meeting 03
-+ Supervisor Meeting 04
-+ Supervisor Meeting 05
++ Meeting 01
++ Meeting 02
++ Meeting 03
++ Meeting 04
++ Meeting 05
 
 </details>
 
