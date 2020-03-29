@@ -41,3 +41,12 @@
 + markdown list 2
 
 </details>
+
+<details>
+<summary>Useful links</summary>
++ markdown list 1
+    + nested list 1
+    + nested list 2
++ markdown list 2
+
+</details>
