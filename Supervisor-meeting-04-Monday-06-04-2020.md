@@ -28,4 +28,7 @@
 * Anything extra?
 
 ### Summary
-*
+* Max 50 pages (30-50 pages)
+* Next meeting 20/04-2020 from 9:15 - 10:00
+* We have all the components except for enemy movement (A.I)
+* Supervisor will ask Jan about the plan for demo meeting on May 6
