@@ -18,6 +18,11 @@
 * 
 
 ### Agenda
+* What is the plan about presentation for the project on the 6. of may?
+* Where we are now with our project/game
+* We need some help with AI
+    * We haven't worked with AI before
+    * What do you suggest we do?
 * Use more LibGDX framework for the project?
     * TileMap etc.
 
