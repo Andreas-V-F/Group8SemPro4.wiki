@@ -22,4 +22,4 @@
 * merge code
 
 ### Summary
-* 
+* Merged code
