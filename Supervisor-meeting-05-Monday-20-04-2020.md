@@ -28,4 +28,5 @@
 
 
 ### Summary
-* 
+* Try to make our own grid with custom tiles
+* Supervisor will ask Jan about the presentation on the 6. of may
