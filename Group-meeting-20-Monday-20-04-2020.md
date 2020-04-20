@@ -27,3 +27,5 @@
     * Lukas: Game stage
 * Report:
     * Mads
+* Helper:
+    * Steffen
