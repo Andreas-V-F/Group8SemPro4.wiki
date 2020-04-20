@@ -3,8 +3,8 @@
 * Online (Discord)
 
 ### Time
-* Friday 19-04-2020
-* 10:00 - 
+* Friday 20-04-2020
+* 09:30 - 10:00
 
 ### Attendees
 * Andreas A
